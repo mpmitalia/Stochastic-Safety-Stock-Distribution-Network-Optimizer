@@ -41,13 +41,3 @@ The first version of the optimizer used a PuLP linear program with a linear appr
 
 **Recommendation:** adopt the optimized, budget-constrained safety-stock policy. It reduces expected stockouts by roughly a quarter at a ~4% cost premium — a favorable trade-off for a business prioritizing service level, and a transparent one for a business more cost-sensitive, since both sides of the trade-off are quantified with confidence intervals rather than presented as a single "the model says so" number.
 
-## Repository structure
-
-```
-notebooks/    - 01_load_dataco.ipynb (ETL) + project_a_pipeline.ipynb (modeling, optimization, simulation, export)
-sql/          - staging schema + integrity-check queries
-dashboard/    - dashboard.pbix + the CSVs it's built from
-documentation/- architecture diagram
-presentation/ - executive client-deck (see note below)
-data/         - column dictionary only (raw data not committed; see Kaggle link above)
-```
